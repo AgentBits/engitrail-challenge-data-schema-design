@@ -1,0 +1,3 @@
+-- Write the schema here: CREATE TABLE, CREATE INDEX and CREATE TRIGGER statements.
+-- The README lists every table, column and rule. You can split it into more files in schema/;
+-- they run in file-name order.
